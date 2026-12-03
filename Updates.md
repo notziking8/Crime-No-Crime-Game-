@@ -24,3 +24,15 @@
 - if you take an envelope have like a envelop case symbol in the top right so that the user knows. The envelop should have some details about the case. like a little
 - Also can you make the sentences after ruling guilty like come with a symbol. Like have them show up as symbols and under have what they are and or mean like the community service could be like an orange vest that people wear when picking up trash, prison can be like a cop, jail can be like a cell, fine can be like a money symbol and then warning can be like a finger
 
+
+Rhodes Classroom Feedback:
+
+
+
+
+ 12/3/26
+- The clue shooter if you get any letter in the word it should count. Don't just penelize cause its in the wrong order.
+- Transcript person should be in the background like in the court so the player can see. Once the player asks for the transcript the person gets up and hands it to them.
+- To make the verdict it should be like first bang the gavel again (an animation) and then make the courtroom dark with a spotlight on the defendant and the prosecuter and then rule the crime/have the buttons to choose.
+- The character customization can we make it like better. 
+
